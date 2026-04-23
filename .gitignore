@@ -1,0 +1,6 @@
+# This covers node_modules in BOTH frontend and backend
+**/node_modules/
+**/package-lock.json
+**/.env
+**/dist/
+**/build/
